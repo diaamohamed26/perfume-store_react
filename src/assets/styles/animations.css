@@ -1,0 +1,205 @@
+/* =========================================
+   NOIRÉ - GLOBAL LUXURY ANIMATIONS
+========================================= */
+
+:root {
+  --animation-gold: #c9a46a;
+  --animation-duration: 0.7s;
+  --animation-easing: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Page entrance */
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Page content */
+main {
+  animation: pageFade 0.7s var(--animation-easing) both;
+}
+
+/* Navbar */
+header {
+  animation: fadeDown 0.8s var(--animation-easing) both;
+}
+
+/* Sections */
+main > section {
+  animation: fadeUp 0.8s var(--animation-easing) both;
+}
+
+/* Product and category cards */
+.product-card,
+.category-card,
+.group-card,
+[class*="ProductCard"],
+[class*="CategoryCard"] {
+  transition:
+    transform 0.5s var(--animation-easing),
+    box-shadow 0.5s ease,
+    border-color 0.4s ease;
+}
+
+.product-card:hover,
+.category-card:hover,
+.group-card:hover,
+[class*="ProductCard"]:hover,
+[class*="CategoryCard"]:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.09);
+}
+
+/* Images */
+.product-card img,
+.category-card img,
+.group-card img {
+  transition: transform 0.8s var(--animation-easing);
+}
+
+.product-card:hover img,
+.category-card:hover img,
+.group-card:hover img {
+  transform: scale(1.07);
+}
+
+/* Buttons */
+button,
+.btn,
+[class*="button"] {
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+button:hover,
+.btn:hover,
+[class*="button"]:hover {
+  transform: translateY(-2px);
+}
+
+/* Links */
+a {
+  transition:
+    color 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* Form fields */
+input,
+textarea,
+select {
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--animation-gold);
+  box-shadow: 0 0 0 3px rgba(201, 164, 106, 0.12);
+}
+
+/* Hero image */
+.hero-image {
+  animation: scaleIn 1.2s var(--animation-easing) both;
+}
+
+/* Floating decorative elements */
+.floating {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* Reusable animation classes */
+.animate-fade-in {
+  animation: fadeIn 0.8s ease both;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.8s var(--animation-easing) both;
+}
+
+.animate-fade-down {
+  animation: fadeDown 0.8s var(--animation-easing) both;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.8s var(--animation-easing) both;
+}
+
+/* Stagger delays */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
