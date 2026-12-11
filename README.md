@@ -1,17 +1,93 @@
-# React + Vite
+# Perfium – Premium Perfume Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+\<p align="center">   \<a href="[https://perfume-storereact.vercel.app/](https://perfume-storereact.vercel.app/)">     \<strong>🌐 View Live Website\</strong>   \</a> \</p>
 
-Currently, two official plugins are available:
+Perfium is a modern and elegant perfume e-commerce website built with React. It offers a premium shopping experience with beautiful product displays, interactive features, smooth animations, and a responsive design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+**Website:** [https://perfume-storereact.vercel.app/](https://perfume-storereact.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**GitHub Repository:** [https://github.com/diaamohamed26/perfume-store_react](https://github.com/diaamohamed26/perfume-store_react)
 
-## Expanding the Oxlint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-# perfume-store_react
+- Modern and premium UI/UX design.
+- Responsive layout for desktop, tablet, and mobile.
+- Interactive perfume product collections.
+- Product categories and filtering.
+- Wishlist functionality.
+- Special offers and promotional sections.
+- Newsletter subscription interface.
+- Smooth animations and transitions.
+- Elegant hero section and product showcases.
+
+## 🛠️ Technologies
+
+- React.js
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS
+- CSS3
+- React Router
+- Lucide React
+
+## 💻 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/diaamohamed26/perfume-store_react.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd perfume-store_react
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🏗️ Build for Production
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🌍 Deployment
+
+This project is deployed using **Vercel**.
+
+Every new push to the connected GitHub repository can automatically trigger a new deployment.
+
+**Live URL:** [https://perfume-storereact.vercel.app/](https://perfume-storereact.vercel.app/)
+
+## 👨‍💻 Developer
+
+**Diaa Mohamed Abdelazize**
+
+- GitHub: [https://github.com/diaamohamed26](https://github.com/diaamohamed26)
+- LinkedIn: [https://linkedin.com/in/diaa-mohamed-a50460125](https://linkedin.com/in/diaa-mohamed-a50460125)
+- Portfolio: [https://diaamohamed26.github.io/diaa-portfolio_react/](https://diaamohamed26.github.io/diaa-portfolio_react/)
+
+---
+
+\<p align="center">
+&#x20; Made with ❤️ by Diaa Mohamed
+\</p>
